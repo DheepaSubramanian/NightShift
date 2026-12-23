@@ -1,5 +1,7 @@
 # NightShift
 
+[Local quality gate history](submission/SONAR-HISTORY.md) · [SonarQube Cloud](https://sonarqube.us/project/overview?id=DheepaSubramanian_NightShift)
+
 NightShift uses four Omega agents to check test reliability, scan dependencies, apply eligible updates and automatically document JavaScript while proposing structural changes in a **local checkout**. The scanner reads the npm registry. The update manager installs candidates in a temporary copy, runs tests with coverage, and waits for a passing SonarQube quality gate before replacing local dependencies. Neither agent commits, pushes, or merges Git branches. No LLM key is required.
 
 ## Quick start (Windows PowerShell)
@@ -199,7 +201,7 @@ Rerun the same command after interruption. An unchanged inventory, project path 
 
 ## GitHub Actions is separate from local updates
 
-`.github/workflows/quality.yml` runs tests and coverage on pushes to `main`, pull requests targeting `main`, and manual dispatch. Its SonarQube **Cloud** step cannot access your laptop's `localhost`. For CI-based Cloud analysis, import the repository, disable automatic analysis for that project, and configure the `SONAR_TOKEN` repository secret plus `SONAR_ORGANIZATION` and `SONAR_PROJECT_KEY` repository variables. Use a Cloud token, not your local token. Without these settings the Cloud check fails on trusted runs. Fork and Dependabot pull requests run tests only. CI does not promote updates.
+`.github/workflows/quality.yml` runs tests and coverage on pushes to `main`, pull requests targeting `main`, and manual dispatch. Keep **Automatic Analysis** enabled in the linked SonarQube Cloud project for GitHub changes. Cloud analyzes the repository independently; Actions does not run a second scanner or upload its coverage report. No Sonar token is needed in Actions. Local maintenance still checks the local SonarQube gate before promotion. Local scans do not populate Cloud history.
 
 ## Omega references
 
