@@ -1,0 +1,30 @@
+{
+  "name": "omega-agent-team",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "scan": "node --env-file-if-exists=.env src/index.js",
+    "test": "node --test test/*.test.js",
+    "test:coverage": "node --test --experimental-test-coverage --test-coverage-include=src/*.js --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=lcov.info test/*.test.js",
+    "flakes": "node --env-file-if-exists=.env src/flakes.js",
+    "flakes:fix": "node --env-file-if-exists=.env src/flakes.js --fix",
+    "beautify": "node --env-file-if-exists=.env src/beautify.js",
+    "monitor": "node --env-file-if-exists=.env src/shift.js",
+    "export:log": "node --env-file-if-exists=.env src/shift.js --export",
+    "dashboard": "node --env-file-if-exists=.env src/dashboard.js",
+    "schedule": "node --env-file=.env src/manage.js --nightly",
+    "dry-run": "node --env-file-if-exists=.env src/manage.js",
+    "update:safe": "node --env-file-if-exists=.env src/manage.js --apply",
+    "sonar": "node --env-file-if-exists=.env src/sonar.js"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.4.2",
+    "@future-agi/omega-memory": "1.4.2",
+    "@future-agi/omega-sdk": "1.4.2",
+    "acorn": "8.19.2",
+    "prettier": "3.10.3",
+    "semver": "7.8.6"
+  }
+}

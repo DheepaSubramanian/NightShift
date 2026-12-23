@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NightShift · Control Center</title><link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+<aside>
+  <div class="brand"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="17" cy="19" r="15" fill="#9bf2ca"/><circle cx="24" cy="12" r="13" fill="#142622"/><path d="m26 1 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" fill="#9bf2ca"/></svg>NightShift</div>
+  <small>Control center</small>
+  <nav><button data-view="Overview">◫　Overview</button><button data-view="Repositories">⌘　Repositories</button><button data-view="Agents">◎　Agents</button><button data-view="Run history">◷　Run history</button><button data-view="Test Reliability">◇　Test Reliability</button><button data-view="Pending Approvals">◇　Pending Approvals <b id="pending">0</b></button><button data-view="Code Review">⌘　Code Review</button><button data-view="Inbox">✉　Inbox <b id="badge"></b></button></nav>
+  <div class="foot"><small>Update policy</small><strong>Automatic</strong><p>Tests + SonarQube required<br>Local changes only</p><a href="http://localhost:9002/dashboard?id=omega-agent-team" target="_blank" rel="noreferrer">SonarQube ↗</a></div>
+</aside>
+<main>
+  <header><span id="sync" role="status">Connecting…</span><button id="refresh">↻ Refresh</button><button id="demo" aria-pressed="false">Try demo</button></header>
+  <div class="wrap">
+    <div id="notice" role="alert"></div>
+    <div class="heading"><h1 id="heading">Morning briefing</h1><select id="range" aria-label="Reporting period"><option value="1">Last 24 hours</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="0">All history</option></select></div>
+    <section id="brief"></section><section id="metrics"></section><section id="agents"></section>
+    <section id="repositories" hidden>
+      <form id="projectForm" class="panel report-body">
+        <h2>Maintain a trusted npm project</h2>
+        <label>Public GitHub URL <input id="projectUrl" type="url" required maxlength="180" placeholder="https://github.com/fastify/accept-negotiator"></label>
+        <p class="muted">Runs Node tests on this machine. Eligible updates apply to a managed local copy only after tests and SonarQube pass. Nothing is pushed.</p>
+        <label><input id="trustProject" type="checkbox" required> I trust this repository and its dependencies to run as my user.</label>
+        <label><input id="projectAi" type="checkbox"> Use Tirion and automatically add comments (sends function excerpts, package metadata and failing test excerpts; may incur charges)</label>
+        <label><input id="projectNight" type="checkbox"> Include this checkout nightly at 02:00 UTC</label>
+        <button>Run maintenance</button> <span id="projectMessage" role="status"></span>
+      </form>
+      <div id="projectResults"></div>
+    </section>
+    <section id="reviews" hidden></section>
+    <section id="reliability" hidden></section>
+    <section id="activity" class="panel"><div class="tools"><h2 id="listTitle">Activity</h2><select id="agent" aria-label="Agent"><option>All agents</option></select><select id="status" aria-label="Status"><option>All statuses</option><option>Failed</option><option>Deferred</option><option>Completed</option><option>Applied</option><option>Incomplete</option><option>Running</option><option>Pending</option><option>Queued</option><option>Paused</option><option>Rejected</option></select><button id="mark">Mark all read</button></div><div id="rows"></div></section>
+    <footer>Local time · Select a run to see its timeline and decisions.</footer>
+  </div>
+</main>
+<dialog><form method="dialog"><button aria-label="Close details">×</button></form><div id="detail"></div></dialog>
+</body></html>

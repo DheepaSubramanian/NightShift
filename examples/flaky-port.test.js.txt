@@ -1,0 +1,27 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { once } from 'node:events';
+import { createServer } from 'node:net';
+import { existsSync, unlinkSync, writeFileSync } from 'node:fs';
+
+// Simulate an unrelated service taking the port on every second process start.
+// This is a real socket conflict, not a fabricated assertion or test result.
+const marker = process.env.NIGHTSHIFT_DEMO_MARKER;
+const busy = existsSync(marker);
+if (busy) unlinkSync(marker);
+else writeFileSync(marker, 'occupied next time');
+
+test('health listener starts on loopback', async t => {
+  if (busy) {
+    const neighbor = createServer();
+    neighbor.listen(Number(process.env.NIGHTSHIFT_DEMO_PORT), '127.0.0.1');
+    await once(neighbor, 'listening');
+    t.after(() => neighbor.close());
+  }
+  const server = createServer();
+  server.listen(DEMO_PORT, '127.0.0.1');
+  await once(server, 'listening');
+  t.after(() => server.close());
+  assert.ok(server.address().port > 0);
+  assert.equal(server.address().address, '127.0.0.1');
+});
