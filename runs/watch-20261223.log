@@ -1,0 +1,255 @@
+2026-12-23T04:58:20.185Z  Monitoring started; cutoff 2026-12-23 07:00 EST
+2026-12-23T04:58:20.259Z  NightShift local baseline recorded
+2026-12-23T04:58:20.533Z  d3/d3-array local baseline recorded
+2026-12-23T04:58:20.567Z  fastify/accept-negotiator local baseline recorded
+2026-12-23T04:58:20.579Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T04:58:42.001Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T04:59:10.045Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T04:59:19.710Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T05:00:00.173Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T05:00:15.512Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T05:00:43.107Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T05:00:53.505Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T05:06:34.964Z  NightShift local change detected
+2026-12-23T05:06:50.288Z  NightShift maintenance started
+2026-12-23T05:11:23.101Z  NightShift maintenance Completed
+2026-12-23T05:15:00.180Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T05:15:10.470Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T05:15:29.354Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T05:15:38.887Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T05:17:31.932Z  NightShift local change detected
+2026-12-23T04:58:25.290Z  repository 766387028b6e | Dependency Scanner | workflow.started [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/scan-7a650d0e885a1003-1798001904441-7QTOjO/events.jsonl:1]
+2026-12-23T04:58:25.356Z  repository 766387028b6e | Dependency Scanner | workflow.checkpointed step=0 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/scan-7a650d0e885a1003-1798001904441-7QTOjO/events.jsonl:5]
+2026-12-23T04:58:31.232Z  repository 766387028b6e | Dependency Scanner | workflow.checkpointed step=1 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/scan-7a650d0e885a1003-1798001904441-7QTOjO/events.jsonl:9]
+2026-12-23T04:58:35.082Z  repository 766387028b6e | Dependency Scanner | workflow.checkpointed step=2 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/scan-7a650d0e885a1003-1798001904441-7QTOjO/events.jsonl:13]
+2026-12-23T04:58:37.315Z  repository 766387028b6e | Dependency Scanner | workflow.checkpointed step=3 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/scan-7a650d0e885a1003-1798001904441-7QTOjO/events.jsonl:17]
+2026-12-23T04:58:47.947Z  repository 766387028b6e | Dependency Scanner | workflow.checkpointed step=4 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/scan-7a650d0e885a1003-1798001904441-7QTOjO/events.jsonl:21]
+2026-12-23T04:58:57.312Z  repository 766387028b6e | Dependency Scanner | workflow.checkpointed step=5 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/scan-7a650d0e885a1003-1798001904441-7QTOjO/events.jsonl:25]
+2026-12-23T04:59:07.776Z  repository 766387028b6e | Dependency Scanner | workflow.checkpointed step=6 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/scan-7a650d0e885a1003-1798001904441-7QTOjO/events.jsonl:29]
+2026-12-23T04:59:07.791Z  repository 766387028b6e | Dependency Scanner | workflow.checkpointed step=7 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/scan-7a650d0e885a1003-1798001904441-7QTOjO/events.jsonl:33]
+2026-12-23T04:59:07.800Z  repository 766387028b6e | Dependency Scanner | workflow.checkpointed step=7 phase=finished [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/scan-7a650d0e885a1003-1798001904441-7QTOjO/events.jsonl:34]
+2026-12-23T04:59:07.808Z  repository 766387028b6e | Dependency Scanner | workflow.finished [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/scan-7a650d0e885a1003-1798001904441-7QTOjO/events.jsonl:35]
+2026-12-23T04:59:07.827Z  repository 766387028b6e | Update Manager | workflow.started [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/update-1798001947824-2AsIeB/events.jsonl:1]
+2026-12-23T04:59:07.839Z  repository 766387028b6e | Update Manager | workflow.checkpointed step=0 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/update-1798001947824-2AsIeB/events.jsonl:5]
+2026-12-23T04:59:07.855Z  repository 766387028b6e | Update Manager | workflow.checkpointed step=1 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/update-1798001947824-2AsIeB/events.jsonl:9]
+2026-12-23T04:59:07.870Z  repository 766387028b6e | Update Manager | workflow.checkpointed step=2 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/update-1798001947824-2AsIeB/events.jsonl:13]
+2026-12-23T04:59:07.876Z  repository 766387028b6e | Update Manager | workflow.checkpointed step=2 phase=finished [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/update-1798001947824-2AsIeB/events.jsonl:14]
+2026-12-23T04:59:07.882Z  repository 766387028b6e | Update Manager | workflow.finished [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/update-1798001947824-2AsIeB/events.jsonl:15]
+2026-12-23T04:59:18.229Z  repository 766387028b6e | Flaky Test Agent | workflow.started [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/flake-1798001958225-3b3b0353da6383168e25de1a-jNEUMX/events.jsonl:1]
+2026-12-23T04:59:18.243Z  repository 766387028b6e | Flaky Test Agent | workflow.checkpointed step=0 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/flake-1798001958225-3b3b0353da6383168e25de1a-jNEUMX/events.jsonl:5]
+2026-12-23T04:59:19.051Z  repository 766387028b6e | Flaky Test Agent | workflow.checkpointed step=1 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/flake-1798001958225-3b3b0353da6383168e25de1a-jNEUMX/events.jsonl:9]
+2026-12-23T04:59:19.899Z  repository 766387028b6e | Flaky Test Agent | workflow.checkpointed step=2 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/flake-1798001958225-3b3b0353da6383168e25de1a-jNEUMX/events.jsonl:13]
+2026-12-23T04:59:20.633Z  repository 766387028b6e | Flaky Test Agent | workflow.checkpointed step=3 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/flake-1798001958225-3b3b0353da6383168e25de1a-jNEUMX/events.jsonl:17]
+2026-12-23T04:59:20.656Z  repository 766387028b6e | Flaky Test Agent | workflow.checkpointed step=4 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/flake-1798001958225-3b3b0353da6383168e25de1a-jNEUMX/events.jsonl:21]
+2026-12-23T04:59:20.664Z  repository 766387028b6e | Flaky Test Agent | workflow.checkpointed step=4 phase=finished [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/flake-1798001958225-3b3b0353da6383168e25de1a-jNEUMX/events.jsonl:22]
+2026-12-23T04:59:20.672Z  repository 766387028b6e | Flaky Test Agent | workflow.finished [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/flake-1798001958225-3b3b0353da6383168e25de1a-jNEUMX/events.jsonl:23]
+2026-12-23T04:59:20.681Z  repository 766387028b6e | Flaky Test Agent | workflow.started [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/flake-1798001958225-3b3b0353da6383168e25de1a-jNEUMX/diagnosis/events.jsonl:1]
+2026-12-23T04:59:20.693Z  repository 766387028b6e | Flaky Test Agent | workflow.checkpointed step=0 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/flake-1798001958225-3b3b0353da6383168e25de1a-jNEUMX/diagnosis/events.jsonl:5]
+2026-12-23T04:59:20.713Z  repository 766387028b6e | Flaky Test Agent | workflow.checkpointed step=1 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/flake-1798001958225-3b3b0353da6383168e25de1a-jNEUMX/diagnosis/events.jsonl:9]
+2026-12-23T04:59:20.729Z  repository 766387028b6e | Flaky Test Agent | workflow.checkpointed step=2 phase=after_superstep [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/flake-1798001958225-3b3b0353da6383168e25de1a-jNEUMX/diagnosis/events.jsonl:13]
+2026-12-23T04:59:20.739Z  repository 766387028b6e | Flaky Test Agent | workflow.checkpointed step=2 phase=finished [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/flake-1798001958225-3b3b0353da6383168e25de1a-jNEUMX/diagnosis/events.jsonl:14]
+2026-12-23T04:59:20.746Z  repository 766387028b6e | Flaky Test Agent | workflow.finished [event:repositories/766387028b6ed637e2f4d7cf88b674521f0aa59a42270e2f607e5b3b171091b9/reports/flake-1798001958225-3b3b0353da6383168e25de1a-jNEUMX/diagnosis/events.jsonl:15]
+2026-12-23T05:07:02.827Z  NightShift | Code Organizer | workflow.started [event:beautify-458c106881c2e7db66888b09a9dea49358af97e06479c56e40896e4c0e5c143a/events.jsonl:1]
+2026-12-23T05:07:02.856Z  NightShift | Code Organizer | workflow.checkpointed step=0 phase=after_superstep [event:beautify-458c106881c2e7db66888b09a9dea49358af97e06479c56e40896e4c0e5c143a/events.jsonl:5]
+2026-12-23T05:07:02.965Z  NightShift | Code Organizer | workflow.checkpointed step=1 phase=after_superstep [event:beautify-458c106881c2e7db66888b09a9dea49358af97e06479c56e40896e4c0e5c143a/events.jsonl:9]
+2026-12-23T05:07:02.978Z  NightShift | Code Organizer | workflow.checkpointed step=2 phase=after_superstep [event:beautify-458c106881c2e7db66888b09a9dea49358af97e06479c56e40896e4c0e5c143a/events.jsonl:13]
+2026-12-23T05:07:02.983Z  NightShift | Code Organizer | workflow.checkpointed step=2 phase=finished [event:beautify-458c106881c2e7db66888b09a9dea49358af97e06479c56e40896e4c0e5c143a/events.jsonl:14]
+2026-12-23T05:07:02.988Z  NightShift | Code Organizer | workflow.finished [event:beautify-458c106881c2e7db66888b09a9dea49358af97e06479c56e40896e4c0e5c143a/events.jsonl:15]
+2026-12-23T05:07:03.150Z  NightShift | Flaky Test Agent | workflow.started [event:flake-1798002423147-9d709ddf31c53d1ba6070afc83e681fdb4860327dca90392c7c847f62b82b98d-LKIpit/events.jsonl:1]
+2026-12-23T05:07:03.162Z  NightShift | Flaky Test Agent | workflow.checkpointed step=0 phase=after_superstep [event:flake-1798002423147-9d709ddf31c53d1ba6070afc83e681fdb4860327dca90392c7c847f62b82b98d-LKIpit/events.jsonl:5]
+2026-12-23T05:07:43.544Z  NightShift | Flaky Test Agent | workflow.checkpointed step=1 phase=after_superstep [event:flake-1798002423147-9d709ddf31c53d1ba6070afc83e681fdb4860327dca90392c7c847f62b82b98d-LKIpit/events.jsonl:9]
+2026-12-23T05:08:12.824Z  NightShift | Flaky Test Agent | workflow.checkpointed step=2 phase=after_superstep [event:flake-1798002423147-9d709ddf31c53d1ba6070afc83e681fdb4860327dca90392c7c847f62b82b98d-LKIpit/events.jsonl:13]
+2026-12-23T05:08:35.967Z  NightShift | Flaky Test Agent | workflow.checkpointed step=3 phase=after_superstep [event:flake-1798002423147-9d709ddf31c53d1ba6070afc83e681fdb4860327dca90392c7c847f62b82b98d-LKIpit/events.jsonl:17]
+2026-12-23T05:08:35.985Z  NightShift | Flaky Test Agent | workflow.checkpointed step=4 phase=after_superstep [event:flake-1798002423147-9d709ddf31c53d1ba6070afc83e681fdb4860327dca90392c7c847f62b82b98d-LKIpit/events.jsonl:21]
+2026-12-23T05:08:35.992Z  NightShift | Flaky Test Agent | workflow.checkpointed step=4 phase=finished [event:flake-1798002423147-9d709ddf31c53d1ba6070afc83e681fdb4860327dca90392c7c847f62b82b98d-LKIpit/events.jsonl:22]
+2026-12-23T05:08:35.999Z  NightShift | Flaky Test Agent | workflow.finished [event:flake-1798002423147-9d709ddf31c53d1ba6070afc83e681fdb4860327dca90392c7c847f62b82b98d-LKIpit/events.jsonl:23]
+2026-12-23T05:08:36.009Z  NightShift | Flaky Test Agent | workflow.started [event:flake-1798002423147-9d709ddf31c53d1ba6070afc83e681fdb4860327dca90392c7c847f62b82b98d-LKIpit/diagnosis/events.jsonl:1]
+2026-12-23T05:08:36.022Z  NightShift | Flaky Test Agent | workflow.checkpointed step=0 phase=after_superstep [event:flake-1798002423147-9d709ddf31c53d1ba6070afc83e681fdb4860327dca90392c7c847f62b82b98d-LKIpit/diagnosis/events.jsonl:5]
+2026-12-23T05:08:36.043Z  NightShift | Flaky Test Agent | workflow.checkpointed step=1 phase=after_superstep [event:flake-1798002423147-9d709ddf31c53d1ba6070afc83e681fdb4860327dca90392c7c847f62b82b98d-LKIpit/diagnosis/events.jsonl:9]
+2026-12-23T05:08:36.056Z  NightShift | Flaky Test Agent | workflow.checkpointed step=2 phase=after_superstep [event:flake-1798002423147-9d709ddf31c53d1ba6070afc83e681fdb4860327dca90392c7c847f62b82b98d-LKIpit/diagnosis/events.jsonl:13]
+2026-12-23T05:08:36.064Z  NightShift | Flaky Test Agent | workflow.checkpointed step=2 phase=finished [event:flake-1798002423147-9d709ddf31c53d1ba6070afc83e681fdb4860327dca90392c7c847f62b82b98d-LKIpit/diagnosis/events.jsonl:14]
+2026-12-23T05:08:36.071Z  NightShift | Flaky Test Agent | workflow.finished [event:flake-1798002423147-9d709ddf31c53d1ba6070afc83e681fdb4860327dca90392c7c847f62b82b98d-LKIpit/diagnosis/events.jsonl:15]
+2026-12-23T05:08:36.207Z  NightShift | Dependency Scanner | workflow.started [event:scan-f0e167c8a161da0c-1798002516203-B3QVdK/events.jsonl:1]
+2026-12-23T05:08:36.224Z  NightShift | Dependency Scanner | workflow.checkpointed step=0 phase=after_superstep [event:scan-f0e167c8a161da0c-1798002516203-B3QVdK/events.jsonl:5]
+2026-12-23T05:08:45.030Z  NightShift | Dependency Scanner | workflow.checkpointed step=1 phase=after_superstep [event:scan-f0e167c8a161da0c-1798002516203-B3QVdK/events.jsonl:9]
+2026-12-23T05:08:54.309Z  NightShift | Dependency Scanner | workflow.checkpointed step=2 phase=after_superstep [event:scan-f0e167c8a161da0c-1798002516203-B3QVdK/events.jsonl:13]
+2026-12-23T05:09:02.998Z  NightShift | Dependency Scanner | workflow.checkpointed step=3 phase=after_superstep [event:scan-f0e167c8a161da0c-1798002516203-B3QVdK/events.jsonl:17]
+2026-12-23T05:09:04.572Z  NightShift | Dependency Scanner | workflow.checkpointed step=4 phase=after_superstep [event:scan-f0e167c8a161da0c-1798002516203-B3QVdK/events.jsonl:21]
+2026-12-23T05:09:05.871Z  NightShift | Dependency Scanner | workflow.checkpointed step=5 phase=after_superstep [event:scan-f0e167c8a161da0c-1798002516203-B3QVdK/events.jsonl:25]
+2026-12-23T05:09:07.725Z  NightShift | Dependency Scanner | workflow.checkpointed step=6 phase=after_superstep [event:scan-f0e167c8a161da0c-1798002516203-B3QVdK/events.jsonl:29]
+2026-12-23T05:09:07.736Z  NightShift | Dependency Scanner | workflow.checkpointed step=7 phase=after_superstep [event:scan-f0e167c8a161da0c-1798002516203-B3QVdK/events.jsonl:33]
+2026-12-23T05:09:07.744Z  NightShift | Dependency Scanner | workflow.checkpointed step=7 phase=finished [event:scan-f0e167c8a161da0c-1798002516203-B3QVdK/events.jsonl:34]
+2026-12-23T05:09:07.749Z  NightShift | Dependency Scanner | workflow.finished [event:scan-f0e167c8a161da0c-1798002516203-B3QVdK/events.jsonl:35]
+2026-12-23T05:09:07.769Z  NightShift | Update Manager | workflow.started [event:update-1798002516081-uTDPSy/events.jsonl:1]
+2026-12-23T05:09:07.780Z  NightShift | Update Manager | workflow.checkpointed step=0 phase=after_superstep [event:update-1798002516081-uTDPSy/events.jsonl:5]
+2026-12-23T05:09:07.795Z  NightShift | Update Manager | workflow.checkpointed step=1 phase=after_superstep [event:update-1798002516081-uTDPSy/events.jsonl:9]
+2026-12-23T05:09:07.808Z  NightShift | Update Manager | workflow.checkpointed step=2 phase=after_superstep [event:update-1798002516081-uTDPSy/events.jsonl:13]
+2026-12-23T05:09:07.815Z  NightShift | Update Manager | workflow.checkpointed step=2 phase=finished [event:update-1798002516081-uTDPSy/events.jsonl:14]
+2026-12-23T05:09:07.821Z  NightShift | Update Manager | workflow.finished [event:update-1798002516081-uTDPSy/events.jsonl:15]
+2026-12-23T05:14:21.752Z  NightShift recovery test | Dependency Scanner | workflow.started [event:recovery-SNg0Ng/scan-072cb3d0fc1936ef-1798002861740-f7FkNy/events.jsonl:1]
+2026-12-23T05:14:21.770Z  NightShift recovery test | Dependency Scanner | workflow.checkpointed step=0 phase=after_superstep [event:recovery-SNg0Ng/scan-072cb3d0fc1936ef-1798002861740-f7FkNy/events.jsonl:5]
+2026-12-23T05:14:21.814Z  NightShift recovery test | Recovery | interrupt PID 31172 lookup @future-agi/omega-core [event:recovery-SNg0Ng/recovery.log:2]
+2026-12-23T05:14:25.165Z  NightShift recovery test | Dependency Scanner | workflow.checkpointed step=1 phase=after_superstep [event:recovery-SNg0Ng/scan-072cb3d0fc1936ef-1798002861740-f7FkNy/events.jsonl:9]
+2026-12-23T05:14:25.178Z  NightShift recovery test | Recovery | interrupt PID 31172 lookup @future-agi/omega-memory [event:recovery-SNg0Ng/recovery.log:3]
+2026-12-23T05:14:27.437Z  NightShift recovery test | Dependency Scanner | workflow.checkpointed step=2 phase=after_superstep [event:recovery-SNg0Ng/scan-072cb3d0fc1936ef-1798002861740-f7FkNy/events.jsonl:13]
+2026-12-23T05:14:27.448Z  NightShift recovery test | Recovery | interrupt PID 31172 lookup @future-agi/omega-sdk [event:recovery-SNg0Ng/recovery.log:4]
+2026-12-23T05:14:29.406Z  NightShift recovery test | Dependency Scanner | workflow.checkpointed step=3 phase=after_superstep [event:recovery-SNg0Ng/scan-072cb3d0fc1936ef-1798002861740-f7FkNy/events.jsonl:17]
+2026-12-23T05:14:29.438Z  NightShift recovery test | Recovery | interrupt PID 31172 exit null signal SIGTERM [event:recovery-SNg0Ng/recovery.log:5]
+2026-12-23T05:14:29.443Z  NightShift recovery test | Recovery | Stopped with 3 saved dependencies; restarting [event:recovery-SNg0Ng/recovery.log:6]
+2026-12-23T05:14:34.760Z  NightShift recovery test | Dependency Scanner | checkpoint loaded [event:recovery-SNg0Ng/scan-072cb3d0fc1936ef-1798002861740-f7FkNy/events.jsonl:20]
+2026-12-23T05:14:34.780Z  NightShift recovery test | Dependency Scanner | workflow.started [event:recovery-SNg0Ng/scan-072cb3d0fc1936ef-1798002861740-f7FkNy/events.jsonl:21]
+2026-12-23T05:14:34.823Z  NightShift recovery test | Recovery | resume PID 5948 lookup acorn [event:recovery-SNg0Ng/recovery.log:7]
+2026-12-23T05:14:36.622Z  NightShift recovery test | Dependency Scanner | workflow.checkpointed step=4 phase=after_superstep [event:recovery-SNg0Ng/scan-072cb3d0fc1936ef-1798002861740-f7FkNy/events.jsonl:25]
+2026-12-23T05:14:36.634Z  NightShift recovery test | Recovery | resume PID 5948 lookup prettier [event:recovery-SNg0Ng/recovery.log:8]
+2026-12-23T05:14:38.352Z  NightShift recovery test | Dependency Scanner | workflow.checkpointed step=5 phase=after_superstep [event:recovery-SNg0Ng/scan-072cb3d0fc1936ef-1798002861740-f7FkNy/events.jsonl:29]
+2026-12-23T05:14:38.364Z  NightShift recovery test | Recovery | resume PID 5948 lookup semver [event:recovery-SNg0Ng/recovery.log:9]
+2026-12-23T05:14:39.976Z  NightShift recovery test | Dependency Scanner | workflow.checkpointed step=6 phase=after_superstep [event:recovery-SNg0Ng/scan-072cb3d0fc1936ef-1798002861740-f7FkNy/events.jsonl:33]
+2026-12-23T05:14:39.990Z  NightShift recovery test | Dependency Scanner | workflow.checkpointed step=7 phase=after_superstep [event:recovery-SNg0Ng/scan-072cb3d0fc1936ef-1798002861740-f7FkNy/events.jsonl:37]
+2026-12-23T05:14:39.996Z  NightShift recovery test | Dependency Scanner | workflow.checkpointed step=7 phase=finished [event:recovery-SNg0Ng/scan-072cb3d0fc1936ef-1798002861740-f7FkNy/events.jsonl:38]
+2026-12-23T05:14:40.001Z  NightShift recovery test | Dependency Scanner | workflow.finished [event:recovery-SNg0Ng/scan-072cb3d0fc1936ef-1798002861740-f7FkNy/events.jsonl:39]
+2026-12-23T05:14:40.036Z  NightShift recovery test | Recovery | resume PID 5948 exit 0 signal null [event:recovery-SNg0Ng/recovery.log:10]
+2026-12-23T05:14:40.042Z  NightShift recovery test | Recovery | Verified checkpoint loaded, 3 remaining lookups, 6 total, no repeats [event:recovery-SNg0Ng/recovery.log:11]
+2026-12-23T05:17:47.798Z  NightShift maintenance started
+2026-12-23T05:18:06.271Z  NightShift | Code Organizer | workflow.started [event:beautify-38961d2a718b8080cfe1b9976e865d9e37ea448b30a22339dc93fa57fb40c1bc/events.jsonl:1]
+2026-12-23T05:18:06.291Z  NightShift | Code Organizer | workflow.checkpointed step=0 phase=after_superstep [event:beautify-38961d2a718b8080cfe1b9976e865d9e37ea448b30a22339dc93fa57fb40c1bc/events.jsonl:5]
+2026-12-23T05:18:06.400Z  NightShift | Code Organizer | workflow.checkpointed step=1 phase=after_superstep [event:beautify-38961d2a718b8080cfe1b9976e865d9e37ea448b30a22339dc93fa57fb40c1bc/events.jsonl:9]
+2026-12-23T05:18:06.419Z  NightShift | Code Organizer | workflow.checkpointed step=2 phase=after_superstep [event:beautify-38961d2a718b8080cfe1b9976e865d9e37ea448b30a22339dc93fa57fb40c1bc/events.jsonl:13]
+2026-12-23T05:18:06.428Z  NightShift | Code Organizer | workflow.checkpointed step=2 phase=finished [event:beautify-38961d2a718b8080cfe1b9976e865d9e37ea448b30a22339dc93fa57fb40c1bc/events.jsonl:14]
+2026-12-23T05:18:06.997Z  NightShift | Code Organizer | workflow.finished [event:beautify-38961d2a718b8080cfe1b9976e865d9e37ea448b30a22339dc93fa57fb40c1bc/events.jsonl:15]
+2026-12-23T05:18:12.564Z  NightShift | Flaky Test Agent | workflow.started [event:flake-1798003092559-9e6a9ff995604482895c8ee2e9e36f787de83b0c44289918d5408585055be257-wYmM22/events.jsonl:1]
+2026-12-23T05:18:12.586Z  NightShift | Flaky Test Agent | workflow.checkpointed step=0 phase=after_superstep [event:flake-1798003092559-9e6a9ff995604482895c8ee2e9e36f787de83b0c44289918d5408585055be257-wYmM22/events.jsonl:5]
+2026-12-23T05:19:13.449Z  NightShift | Flaky Test Agent | workflow.checkpointed step=1 phase=after_superstep [event:flake-1798003092559-9e6a9ff995604482895c8ee2e9e36f787de83b0c44289918d5408585055be257-wYmM22/events.jsonl:9]
+2026-12-23T05:19:46.860Z  NightShift | Flaky Test Agent | workflow.checkpointed step=2 phase=after_superstep [event:flake-1798003092559-9e6a9ff995604482895c8ee2e9e36f787de83b0c44289918d5408585055be257-wYmM22/events.jsonl:13]
+2026-12-23T05:20:26.335Z  NightShift | Flaky Test Agent | workflow.checkpointed step=3 phase=after_superstep [event:flake-1798003092559-9e6a9ff995604482895c8ee2e9e36f787de83b0c44289918d5408585055be257-wYmM22/events.jsonl:17]
+2026-12-23T05:20:26.354Z  NightShift | Flaky Test Agent | workflow.checkpointed step=4 phase=after_superstep [event:flake-1798003092559-9e6a9ff995604482895c8ee2e9e36f787de83b0c44289918d5408585055be257-wYmM22/events.jsonl:21]
+2026-12-23T05:20:26.364Z  NightShift | Flaky Test Agent | workflow.checkpointed step=4 phase=finished [event:flake-1798003092559-9e6a9ff995604482895c8ee2e9e36f787de83b0c44289918d5408585055be257-wYmM22/events.jsonl:22]
+2026-12-23T05:20:26.371Z  NightShift | Flaky Test Agent | workflow.finished [event:flake-1798003092559-9e6a9ff995604482895c8ee2e9e36f787de83b0c44289918d5408585055be257-wYmM22/events.jsonl:23]
+2026-12-23T05:20:26.380Z  NightShift | Flaky Test Agent | workflow.started [event:flake-1798003092559-9e6a9ff995604482895c8ee2e9e36f787de83b0c44289918d5408585055be257-wYmM22/diagnosis/events.jsonl:1]
+2026-12-23T05:20:26.393Z  NightShift | Flaky Test Agent | workflow.checkpointed step=0 phase=after_superstep [event:flake-1798003092559-9e6a9ff995604482895c8ee2e9e36f787de83b0c44289918d5408585055be257-wYmM22/diagnosis/events.jsonl:5]
+2026-12-23T05:20:26.412Z  NightShift | Flaky Test Agent | workflow.checkpointed step=1 phase=after_superstep [event:flake-1798003092559-9e6a9ff995604482895c8ee2e9e36f787de83b0c44289918d5408585055be257-wYmM22/diagnosis/events.jsonl:9]
+2026-12-23T05:20:26.429Z  NightShift | Flaky Test Agent | workflow.checkpointed step=2 phase=after_superstep [event:flake-1798003092559-9e6a9ff995604482895c8ee2e9e36f787de83b0c44289918d5408585055be257-wYmM22/diagnosis/events.jsonl:13]
+2026-12-23T05:20:26.436Z  NightShift | Flaky Test Agent | workflow.checkpointed step=2 phase=finished [event:flake-1798003092559-9e6a9ff995604482895c8ee2e9e36f787de83b0c44289918d5408585055be257-wYmM22/diagnosis/events.jsonl:14]
+2026-12-23T05:20:26.442Z  NightShift | Flaky Test Agent | workflow.finished [event:flake-1798003092559-9e6a9ff995604482895c8ee2e9e36f787de83b0c44289918d5408585055be257-wYmM22/diagnosis/events.jsonl:15]
+2026-12-23T05:20:26.604Z  NightShift | Dependency Scanner | workflow.started [event:scan-f0e167c8a161da0c-1798003226601-rJCOkT/events.jsonl:1]
+2026-12-23T05:20:26.616Z  NightShift | Dependency Scanner | workflow.checkpointed step=0 phase=after_superstep [event:scan-f0e167c8a161da0c-1798003226601-rJCOkT/events.jsonl:5]
+2026-12-23T05:20:42.701Z  NightShift | Dependency Scanner | workflow.checkpointed step=1 phase=after_superstep [event:scan-f0e167c8a161da0c-1798003226601-rJCOkT/events.jsonl:9]
+2026-12-23T05:20:53.103Z  NightShift | Dependency Scanner | workflow.checkpointed step=2 phase=after_superstep [event:scan-f0e167c8a161da0c-1798003226601-rJCOkT/events.jsonl:13]
+2026-12-23T05:21:05.071Z  NightShift | Dependency Scanner | workflow.checkpointed step=3 phase=after_superstep [event:scan-f0e167c8a161da0c-1798003226601-rJCOkT/events.jsonl:17]
+2026-12-23T05:21:07.070Z  NightShift | Dependency Scanner | workflow.checkpointed step=4 phase=after_superstep [event:scan-f0e167c8a161da0c-1798003226601-rJCOkT/events.jsonl:21]
+2026-12-23T05:21:08.729Z  NightShift | Dependency Scanner | workflow.checkpointed step=5 phase=after_superstep [event:scan-f0e167c8a161da0c-1798003226601-rJCOkT/events.jsonl:25]
+2026-12-23T05:21:10.468Z  NightShift | Dependency Scanner | workflow.checkpointed step=6 phase=after_superstep [event:scan-f0e167c8a161da0c-1798003226601-rJCOkT/events.jsonl:29]
+2026-12-23T05:21:10.483Z  NightShift | Dependency Scanner | workflow.checkpointed step=7 phase=after_superstep [event:scan-f0e167c8a161da0c-1798003226601-rJCOkT/events.jsonl:33]
+2026-12-23T05:21:10.489Z  NightShift | Dependency Scanner | workflow.checkpointed step=7 phase=finished [event:scan-f0e167c8a161da0c-1798003226601-rJCOkT/events.jsonl:34]
+2026-12-23T05:21:10.495Z  NightShift | Dependency Scanner | workflow.finished [event:scan-f0e167c8a161da0c-1798003226601-rJCOkT/events.jsonl:35]
+2026-12-23T05:21:10.519Z  NightShift | Update Manager | workflow.started [event:update-1798003226455-MFexby/events.jsonl:1]
+2026-12-23T05:21:10.532Z  NightShift | Update Manager | workflow.checkpointed step=0 phase=after_superstep [event:update-1798003226455-MFexby/events.jsonl:5]
+2026-12-23T05:21:10.552Z  NightShift | Update Manager | workflow.checkpointed step=1 phase=after_superstep [event:update-1798003226455-MFexby/events.jsonl:9]
+2026-12-23T05:21:10.567Z  NightShift | Update Manager | workflow.checkpointed step=2 phase=after_superstep [event:update-1798003226455-MFexby/events.jsonl:13]
+2026-12-23T05:21:10.574Z  NightShift | Update Manager | workflow.checkpointed step=2 phase=finished [event:update-1798003226455-MFexby/events.jsonl:14]
+2026-12-23T05:21:10.581Z  NightShift | Update Manager | workflow.finished [event:update-1798003226455-MFexby/events.jsonl:15]
+2026-12-23T05:23:32.056Z  NightShift maintenance Completed
+2026-12-23T05:30:00.174Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T05:30:13.522Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T05:30:26.950Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T05:30:35.730Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T05:45:00.254Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T05:45:13.172Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T05:45:24.902Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T05:45:31.938Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T06:00:00.198Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T06:00:12.734Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T06:00:24.248Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T06:00:37.991Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T06:15:00.300Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T06:15:12.463Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T06:15:23.631Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T06:15:31.419Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T06:30:00.175Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T06:30:07.678Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T06:30:22.213Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T06:30:31.287Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T06:45:00.269Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T06:45:12.125Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T06:45:23.331Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T06:45:30.245Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T07:00:00.226Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T07:00:12.576Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T07:00:25.107Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T07:00:32.817Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T07:15:00.224Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T07:15:12.316Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T07:15:23.258Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T07:15:29.668Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T07:30:00.240Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T07:30:07.866Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T07:30:19.458Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T07:30:28.024Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T07:45:00.228Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T07:45:07.425Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T07:45:18.602Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T07:45:27.188Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T08:00:00.191Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T08:00:07.963Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T08:00:19.234Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T08:00:25.539Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T08:15:00.341Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T08:15:12.047Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T08:15:23.056Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T08:15:29.633Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T08:30:00.207Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T08:30:14.091Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T08:30:25.619Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T08:30:34.094Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T08:45:00.279Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T08:45:11.975Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T08:45:23.905Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T08:45:31.293Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T09:00:00.239Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T09:00:13.006Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T09:00:25.181Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T09:00:33.333Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T09:15:00.222Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T09:15:07.210Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T09:15:18.275Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T09:15:24.828Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T09:30:00.232Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T09:30:07.756Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T09:30:19.002Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T09:30:25.654Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T09:45:00.182Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T09:45:12.594Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T09:45:24.380Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T09:45:30.924Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T10:00:00.188Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T10:00:13.379Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T10:00:25.180Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T10:00:32.185Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T10:15:00.224Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T10:15:12.244Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T10:15:23.238Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T10:15:29.633Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T10:30:00.213Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T10:30:13.892Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T10:30:28.150Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T10:30:36.903Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T10:45:00.172Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T10:45:24.904Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T10:46:06.821Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T10:46:20.308Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T11:00:00.260Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T11:00:15.154Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T11:00:45.572Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T11:00:56.683Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T11:15:00.222Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T11:15:18.902Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T11:15:36.778Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T11:15:46.569Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T11:30:00.204Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T11:30:13.520Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T11:30:35.322Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T11:30:46.129Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T11:45:00.348Z  Status: NightShift watching; d3/d3-array watching; fastify/accept-negotiator watching
+2026-12-23T11:45:12.608Z  NightShift npm latest: 6 checked; baseline or unchanged
+2026-12-23T11:45:33.055Z  d3/d3-array npm latest: 11 checked; baseline or unchanged
+2026-12-23T11:45:42.819Z  fastify/accept-negotiator npm latest: 6 checked; baseline or unchanged
+2026-12-23T12:00:00.018Z  Monitoring ended; no further maintenance launches
